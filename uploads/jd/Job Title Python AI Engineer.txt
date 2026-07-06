@@ -1,0 +1,38 @@
+Job Title: Python AI Engineer
+
+Company: TechNova Solutions
+
+Experience Required:
+2-5 Years
+
+Education:
+Bachelor's Degree in Computer Science or Information Technology
+
+Required Skills:
+- Python
+- Machine Learning
+- Natural Language Processing (NLP)
+- SQL
+- REST APIs
+- Git
+- Docker
+- Data Structures & Algorithms
+
+Preferred Skills:
+- Streamlit
+- FastAPI
+- AWS
+- TensorFlow or PyTorch
+
+Responsibilities:
+- Develop AI-powered applications using Python.
+- Build NLP-based solutions.
+- Design REST APIs.
+- Collaborate with cross-functional teams.
+- Optimize ML models for production.
+
+Soft Skills:
+- Communication
+- Problem Solving
+- Teamwork
+- Analytical Thinking
